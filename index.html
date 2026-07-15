@@ -1,0 +1,122 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Cổng thông tin các Trang Web</title>
+    <style>
+        * {
+            box-sizing: border-box;
+            margin: 0;
+            padding: 0;
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+        }
+        body {
+            background: radial-gradient(circle at center, #0f172a, #020617);
+            color: #f8fafc;
+            min-height: 100vh;
+            display: flex;
+            flex-direction: column;
+            justify-content: center;
+            align-items: center;
+            padding: 40px 20px;
+        }
+        header {
+            text-align: center;
+            margin-bottom: 50px;
+        }
+        header h1 {
+            font-size: 2.8rem;
+            background: linear-gradient(to right, #38bdf8, #818cf8, #34d399);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            margin-bottom: 12px;
+        }
+        header p {
+            color: #94a3b8;
+            font-size: 1.2rem;
+        }
+        .grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(280px, 1fr));
+            gap: 30px;
+            max-width: 1000px;
+            width: 100%;
+        }
+        .card {
+            background: rgba(30, 41, 59, 0.4);
+            border: 1px solid rgba(255, 255, 255, 0.08);
+            border-radius: 20px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s cubic-bezier(0.4, 0, 0.2, 1);
+            backdrop-filter: blur(10px);
+            display: flex;
+            flex-direction: column;
+            justify-content: space-between;
+        }
+        .card:hover {
+            transform: translateY(-8px);
+            border-color: rgba(255, 255, 255, 0.2);
+            background: rgba(30, 41, 59, 0.6);
+            box-shadow: 0 20px 40px rgba(0, 0, 0, 0.4);
+        }
+        .card h2 {
+            font-size: 1.6rem;
+            margin-bottom: 15px;
+            color: #f1f5f9;
+        }
+        .card p {
+            color: #94a3b8;
+            font-size: 0.95rem;
+            line-height: 1.5;
+            margin-bottom: 25px;
+            flex-grow: 1;
+        }
+        .card.c1 { border-top: 4px solid #38bdf8; }
+        .card.c2 { border-top: 4px solid #f43f5e; }
+        .card.c3 { border-top: 4px solid #10b981; }
+        
+        .btn {
+            display: block;
+            padding: 10px 20px;
+            color: white;
+            text-decoration: none;
+            border-radius: 8px;
+            font-weight: 600;
+            transition: background 0.2s ease;
+        }
+        .c1 .btn { background: #0284c7; }
+        .c1 .btn:hover { background: #0369a1; }
+        
+        .c2 .btn { background: #e11d48; }
+        .c2 .btn:hover { background: #be123c; }
+        
+        .c3 .btn { background: #10b981; }
+        .c3 .btn:hover { background: #059669; }
+    </style>
+</head>
+<body>
+    <header>
+        <h1>Cổng Thông Tin Tổng Hợp</h1>
+        <p>Chọn trang web bạn muốn truy cập bên dưới</p>
+    </header>
+    <div class="grid">
+        <div class="card c1">
+            <h2>Kiến Trúc Phần Mềm</h2>
+            <p>Trang tổng hợp bài giảng, bài tập lớn và tài liệu nghiên cứu về các chất lượng kiến trúc phần mềm.</p>
+            <a href="./kien-truc-phan-mem/" class="btn">Truy cập Trang</a>
+        </div>
+        <div class="card c2">
+            <h2>Mạch Quốc Tấn</h2>
+            <p>Trang Portfolio cá nhân giới thiệu bản thân, kỹ năng lập trình và các dự án đã thực hiện.</p>
+            <a href="./mach-quoc-tan/" class="btn">Truy cập Trang</a>
+        </div>
+        <div class="card c3">
+            <h2>Ân Tiến Nguyên An</h2>
+            <p>Trang giới thiệu cá nhân chia sẻ các dự án mã nguồn mở và bài viết lập trình hệ thống.</p>
+            <a href="./an-tien-nguyen-an/" class="btn">Truy cập Trang</a>
+        </div>
+    </div>
+</body>
+</html>
